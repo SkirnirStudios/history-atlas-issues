@@ -1,0 +1,16 @@
+name: Suggestion or question
+description: Something missing, an idea for teaching with the atlas, or a question about how it was made
+title: "[Suggestion] "
+labels: ["suggestion"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your suggestion or question
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Where in the atlas, if it is about one page
+      placeholder: https://history.skirnirstudios.com/events/salamis/
