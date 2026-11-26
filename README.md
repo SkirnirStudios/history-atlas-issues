@@ -8,8 +8,8 @@ and events of the ancient world, told by the ancient sources. The atlas's code a
 
 ## Reporting an error
 
-Every person, event and place in the atlas has a **Report an error** link that opens this repository's form with the
-page already filled in. Or [open a report here](https://github.com/SkirnirStudios/history-atlas-issues/issues/new?template=error.yml).
+Every person, event, place and investigation in the atlas ends with a **Report it** link that opens this repository's
+form with the page already filled in. Or [open a report here](https://github.com/SkirnirStudios/history-atlas-issues/issues/new?template=error.yml).
 What helps most:
 
 - where: the page's address, or the link the atlas's **Share** button copies;
