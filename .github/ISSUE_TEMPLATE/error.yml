@@ -1,0 +1,48 @@
+name: Report an error
+description: A wrong fact, date, quotation, citation, translation, link or place in the Atlas of Ancient History
+title: "[Error] "
+labels: ["error report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Every claim in the atlas is meant to rest on the passages shown with it, so the most useful report quotes what the page says and names the passage that says otherwise.
+  - type: input
+    id: page
+    attributes:
+      label: Where in the atlas
+      description: The page's address, or the link the atlas's Share button copies.
+      placeholder: https://history.skirnirstudios.com/people/caesar/
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of error
+      options:
+        - A fact or a date
+        - A quotation, or the passage cited for it
+        - A translation
+        - A link (the full text, Pleiades or Wikidata)
+        - A place, border or route on the map
+        - A picture or its caption
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Quote the words on the page if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: How you know
+      description: The ancient passage (author, work and reference, such as Herodotus 7.228), or a modern work, that shows it. Optional, but it helps.
+  - type: input
+    id: credit
+    attributes:
+      label: Credit
+      description: The corrections log credits whoever reports an error by their GitHub name. Write another name here, or "none" to go uncredited.
