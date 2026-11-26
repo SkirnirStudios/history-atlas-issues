@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: The Atlas of Ancient History
+    url: https://history.skirnirstudios.com/
+    about: The atlas itself, free in your browser.
+  - name: Corrections made so far
+    url: https://history.skirnirstudios.com/corrections/
+    about: Every error corrected since the atlas was published, and who reported it.
